@@ -4,10 +4,6 @@
     "logoHighlight": "Workspace",
     "navLinks": [
       {
-        "label": "文档说明",
-        "url": "#"
-      },
-      {
         "label": "GitHub",
         "url": "https://github.com/loogg"
       }
@@ -20,12 +16,8 @@
       "copyright": "© 2026 DevBox Workspace. Designed by 马龙伟. All rights reserved.",
       "links": [
         {
-          "label": "隐私政策",
-          "url": "#"
-        },
-        {
-          "label": "服务条款",
-          "url": "#"
+          "label": "GitHub",
+          "url": "https://github.com/loogg"
         }
       ]
     }
@@ -63,6 +55,16 @@
       "iconImage": "tool-icons/md2word.svg",
       "url": "https://github.com/loogg/md2word",
       "color": "bg-slate-50"
+    },
+    {
+      "id": "polyblock",
+      "name": "PolyBlock · 多语言积木编程工作台",
+      "desc": "浏览器内搭积木实时生成 Lua 5.4 与 Python 3 脚本，内置 WASM 沙箱试跑、双向高亮与日志调试。",
+      "category": "开发",
+      "icon": "Code",
+      "iconImage": "tool-icons/polyblock.svg",
+      "url": "https://loogg.github.io/polyblock/",
+      "color": "bg-indigo-600"
     },
     {
       "id": "ethercat-config",
