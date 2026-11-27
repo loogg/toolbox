@@ -1,6 +1,6 @@
 # PolyBlock 入口上架
 
-日期：2026-11-27。阶段：本地目录变更、构建与浏览器验收已完成，待确认是否直接发布或结合工具箱视觉改版一并发布（尚未提交、打标签或推送）。
+日期：2026-11-27。阶段：已随工具箱 `v1.9.0` 正式提交、打标签并部署至 GitHub Pages，线上资源与新入口已核验通过。
 
 ## 范围与依据
 
@@ -24,6 +24,9 @@
   - 视觉与资源：`polyblock.svg` 返回 HTTP 200 并按 48×48 清晰渲染；1440×900 下标题两行完整无截断，390×844 下单行显示且无横向溢出；控制台无报错、网络请求 0 失败。
   - 既有界面观察（供后续视觉美化参考）：吸顶导航与卡片内部同为 `z-10` 导致向下滚动时卡片内容会覆盖顶栏；390px 窄屏顶栏文字换行。
 
-## 未覆盖项与下一步
+## 远程发布
 
-- 尚未执行 Git 提交、工具箱升版打标签（`v*.*.*`）及推送部署，也未线上抽检，待用户确认是先单独发布还是完成视觉美化后一并发布。
+- 功能提交：`19a2614`；工具箱发布提交与标签：`a9c47ee691b8fd6224bb459876f60b6312ae5672`（`v1.9.0`）。
+- [CI 45949365754](https://github.com/loogg/toolbox/actions/runs/45949365754) 成功；[Release to GitHub Pages 45949365940](https://github.com/loogg/toolbox/actions/runs/45949365940) 成功。
+- 线上 [工具箱首页](https://loogg.github.io/toolbox/)、`index-C6Copx4Q.js`、`index-CoU4dPnm.css`、`tool-icons/polyblock.svg`、`logo.svg` 均返回 HTTP 200；JS、CSS、图标 SHA256 与本地 `/toolbox/` 生产构建逐字节一致，线上 JS 包含精确的 `PolyBlock · 多语言积木编程工作台` 与 `https://loogg.github.io/polyblock/`。
+- 仅发布 `toolbox` 自身更新，未触碰 PolyBlock 或其他工具子仓库；本次仅追加发布记录，不移动 `v1.9.0` 标签。
